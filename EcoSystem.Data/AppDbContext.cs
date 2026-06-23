@@ -1,3 +1,4 @@
+// Contexto de conexion para Entity Framework
 using Microsoft.EntityFrameworkCore;
 using EcoSystem.Data.Models;
 
