@@ -1,3 +1,4 @@
+// Archivo principal de configuracion de la API
 using Microsoft.EntityFrameworkCore;
 using EcoSystem.Data;
 
