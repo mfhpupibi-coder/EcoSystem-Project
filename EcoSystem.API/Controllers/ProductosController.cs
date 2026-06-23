@@ -1,3 +1,4 @@
+// Controlador encargado del CRUD de productos
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using EcoSystem.Data;
